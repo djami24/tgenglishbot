@@ -16,7 +16,8 @@
       "Relative clauses - Defining va Non-defining (who, which, that bilan)",
       "Present Continuous (hozir davom etayotgan harakatlar uchun)",
       "Past Perfect (o'tmish voqealar tartibini ko'rsatish uchun)",
-      "Comparatives and Superlatives - muntazam va notartib shakllar"
+      "Comparatives and Superlatives - muntazam va notartib shakllar",
+      "Must, Have to (majburiyat uchun)"
     ],
     "topic_vocab": [
       "People & Personality (Insonlar va xarakter)",
@@ -77,10 +78,10 @@
     ]
   },
   "grammar_daily": {
-    "date": "2026-11-29",
-    "topic": "Comparatives and Superlatives - muntazam va notartib shakllar",
+    "date": "2026-11-30",
+    "topic": "Must, Have to (majburiyat uchun)",
     "part": 1,
-    "video_url": null,
+    "video_url": "https://www.youtube.com/watch?v=-BN9rZg2pQk",
     "cycle_complete_today": false
   },
   "grammar_archive": [
@@ -678,6 +679,13 @@
       "topic": "Comparatives and Superlatives - muntazam va notartib shakllar",
       "parts": {
         "1": "📊 <b>Comparatives and Superlatives: Kirish</b> (1/5-qism)\n\n📌 <b>Mavzu haqida umumiy tushuncha</b>\n\nBiz kundalik muloqotda narsalar, shaxslar yoki hodisalarni o'zaro solishtirish uchun sifat darajalaridan foydalanamiz. Ingliz tilida bu darajalar ikkiga bo'linadi: <b>Comparative</b> (qiyosiy daraja) va <b>Superlative</b> (orttirma daraja). <b>Comparative</b> darajasi ikkita obyektni o'zaro solishtirish uchun ishlatilsa, <b>Superlative</b> darajasi bir obyektni guruhdagi barcha obyektlardan ajratib ko'rsatish uchun qo'llaniladi. Ushbu grammatik qoidani o'zlashtirish ingliz tilida fikringizni aniq va to'g'ri yetkazishga yordam beradi.\n\n📖 <b>Oddiy misollar:</b>\n\n🔹 <i>Anas is <b>taller</b> than Jasur.</i>\n(Anas Jasurdan <b>uzunroq</b>.)\n\n🔹 <i>This is the <b>most interesting</b> book in the library.</i>\n(Bu kutubxonadagi eng <b>qiziqarli</b> kitob.)\n\n💡 <b>Eslatma:</b>\n\nKeyingi qismlarda bir va ko'p bo'g'inli sifatlar, notartib shakllar va ulardan <b>darak, inkor hamda so'roq gaplar</b> tuzish tartibini batafsil ko'rib chiqamiz. Kanalimizni kuzatib boring!"
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "topic": "Must, Have to (majburiyat uchun)",
+      "parts": {
+        "1": "📌 <b>Must va Have to</b> — Majburiyatni ifodalash (1/5-qism)\n\n💡 Ingliz tilida biror ishni qilish <b>majburiy</b> yoki <b>shart</b> ekanligini ko'rsatish uchun asosan <b>must</b> hamda <b>have to</b> iboralaridan foydalanamiz. Ikkala fe'l ham o'zbek tiliga <i>\"-ishi kerak\"</i> yoki <i>\"-ishi shart\"</i> deb tarjima qilinadi. <b>Must</b> ko'proq so'zlovchining shaxsiy qarori yoki ichki majburiyatini bildirsa, <b>have to</b> tashqi qoidalar va holatlar talab qiladigan majburiyatlarga nisbatan ishlatiladi. Ushbu seriyamiz orqali ushbu grammatik qoidani bosqichma-bosqich to'liq o'rganib olamiz.\n\n📖 <b>Misollar:</b>\n\n🗣️ I <b>must study</b> hard for the exam.\n(Men imtihon uchun ko'p <i>tayyorlanishim kerak</i>.)\n\n🗣️ Drivers <b>have to stop</b> at the red light.\n(Haydovchilar qizil chiroqda <i>to'xtashlari shart</i>.)\n\n📝 Bugun ushbu mavzu bo'yicha umumiy tushunchaga ega bo'ldik. Seriyamizning keyingi qismlarida bu fe'llarning darak, inkor va so'roq gap shakllarini hamda ularning ishlatilishidagi muhim farqlarni batafsil ko'rib chiqamiz."
       }
     }
   ]
