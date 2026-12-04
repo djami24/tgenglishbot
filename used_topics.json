@@ -20,7 +20,8 @@
       "Must, Have to (majburiyat uchun)",
       "First Conditional (kelajakdagi real vaziyatlar uchun)",
       "Should (maslahat uchun)",
-      "Present Perfect (hozirgi vaqt bilan bog'liq o'tmish harakatlari uchun)"
+      "Present Perfect (hozirgi vaqt bilan bog'liq o'tmish harakatlari uchun)",
+      "Tag questions (qo'shimcha savollar - isn't it?, don't they?)"
     ],
     "topic_vocab": [
       "People & Personality (Insonlar va xarakter)",
@@ -87,10 +88,10 @@
     ]
   },
   "grammar_daily": {
-    "date": "2026-12-04",
-    "topic": "Present Perfect (hozirgi vaqt bilan bog'liq o'tmish harakatlari uchun)",
+    "date": "2026-12-05",
+    "topic": "Tag questions (qo'shimcha savollar - isn't it?, don't they?)",
     "part": 1,
-    "video_url": "https://www.youtube.com/watch?v=553eeL1Dvho",
+    "video_url": "https://www.youtube.com/watch?v=YTbGMGcyLPo",
     "cycle_complete_today": false
   },
   "grammar_archive": [
@@ -720,6 +721,13 @@
       "topic": "Present Perfect (hozirgi vaqt bilan bog'liq o'tmish harakatlari uchun)",
       "parts": {
         "1": "📌 <b>Present Perfect</b> zamoni: Hozirgi vaqt bilan bog'liq o'tmish (1/5)\n\n💡 <b>Present Perfect</b> zamoni o'tmishda sodir bo'lgan, lekin natijasi yoki ta'siri <i>hozirgi vaqt</i> bilan bevosita bog'liq bo'lgan harakatlarni ifodalash uchun ishlatiladi. Bu zamonda harakatning aniq <b>qachon</b> sodir bo'lgani emas, balki uning hozirgi <b>natijasi</b> muhim hisoblanadi. Masalan, kalitingizni yo'qotib qo me'yoriy qo'yganingiz o'tmishda sodir bo'lgan, lekin natijada <i>hozir ham</i> uyingizga kira olmayapsiz. Shunday vaziyatlarda aynan ushbu zamon ishlatiladi.\n\n📖 Misollarni ko'rib chiqamiz:\n\n• I <b>have lost</b> my key. (Men kalitimni <b>yo'qotib qo'ydim</b>. — <i>Natijada hozir uyingizga kira olmaysiz</i>).\n\n• She <b>has cooked</b> dinner. (U kechki ovqat <b>pishirdi</b>. — <i>Natijada ovqat tayyor, uni yeyishimiz mumkin</i>).\n\n📝 Bugun ushbu zamonning umumiy ma'nosini tushunib oldik. Keyingi qismlarda esa <b>darak</b>, <b>inkor</b> va <b>so'roq</b> gap shakllarini batafsil ko'rib chiqamiz. Kanalimizni kuzatib boring!"
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "topic": "Tag questions (qo'shimcha savollar - isn't it?, don't they?)",
+      "parts": {
+        "1": "📌 <b>Tag Questions</b> bilan tanishamiz! (1/5-qism)\n\n📖 <b>Tag questions</b> (qo'shimcha savollar) — bu asosiy gap oxiriga qo'shiladigan qisqa savollardir. Biz ularni suhbatdoshimizdan o'z fikrimizni <i>tasdiqlashini</i> so'rash yoki muloqotni <i>samimiy</i> davom ettirish uchun ishlatamiz. O'zbek tilida bu ibora <b>\"shunday emasmi?\"</b>, <b>\"to'g'rimi?\"</b> yoki gap oxiridagi <b>\"-a?\"</b> qo'shimchasiga to'g'ri keladi. Ushbu qoida ingliz tilida erkin va tabiiy so'zlashish uchun juda muhim hisoblanadi.\n\n🗣️ <b>Misollar:</b>\n\n• You are a student, <b>aren't you?</b>\n(Siz talabasiz, <b>shunday emasmi?</b>)\n\n• They live here, <b>don't they?</b>\n(Ular shu yerda yashashadi, <b>to'g'rimi?</b>)\n\n• It is a beautiful day, <b>isn't it?</b>\n(Bugun ajoyib kun, <b>shunday emasmi?</b>)\n\n📝 Bu seriyamizning <b>birinchi qismi</b> edi. Keyingi postlarimizda darak va inkor gaplarda <b>Tag questions</b> shakllanishi hamda ularning turli zamonlarda qo'llanish qoidalarini batafsil ko'rib chiqamiz."
       }
     }
   ]
