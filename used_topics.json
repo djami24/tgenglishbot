@@ -23,7 +23,8 @@
       "Present Perfect (hozirgi vaqt bilan bog'liq o'tmish harakatlari uchun)",
       "Tag questions (qo'shimcha savollar - isn't it?, don't they?)",
       "Present Simple (oddiy hozirgi zamon - odatlar va faktlar uchun)",
-      "Quantifiers (some, any, much, many, a lot of, few, little va boshqalar)"
+      "Quantifiers (some, any, much, many, a lot of, few, little va boshqalar)",
+      "Present Continuous for future (rejalashtirilgan kelajak tadbirlar uchun)"
     ],
     "topic_vocab": [
       "People & Personality (Insonlar va xarakter)",
@@ -99,11 +100,11 @@
     ]
   },
   "grammar_daily": {
-    "date": "2026-12-07",
-    "topic": "Quantifiers (some, any, much, many, a lot of, few, little va boshqalar)",
+    "date": "2026-12-08",
+    "topic": "Present Continuous for future (rejalashtirilgan kelajak tadbirlar uchun)",
     "part": 1,
-    "video_url": "https://www.youtube.com/watch?v=2rH3zGr0u1g",
-    "cycle_complete_today": false
+    "video_url": "https://www.youtube.com/watch?v=QqxdZzOorAU",
+    "cycle_complete_today": true
   },
   "grammar_archive": [
     {
@@ -758,6 +759,13 @@
       "topic": "Quantifiers (some, any, much, many, a lot of, few, little va boshqalar)",
       "parts": {
         "1": "📌 <b>Grammar Series: Quantifiers</b> (Miqdor so'zlari) — 1/5-qism\n\n📖 Ingliz tilida <b>quantifiers</b> (miqdor ko'rsatkichlari) otlardan oldin kelib, uning qancha miqdorda ekanligini ko'rsatish uchun xizmat qiladi. Ular narsa-buyum yoki insonlarning <b>aniq sonini emas</b>, balki umumiy miqdorini (masalan: ko'p, oz, bir qancha) ifodalash uchun ishlatiladi. Ushbu so'zlar kundalik muloqotda fikrimizni aniq va ravon yetkazishga yordam beradi. Ular otning <b>sanaladigan</b> yoki <b>sanalmaydigan</b> turiga qarab turlicha qo'llaniladi.\n\n💡 <b>Misollar:</b>\n\n🔹 I have <b>some</b> friends in London.\n<i>(Mening Londonda bir qancha do'stlarim bor.)</i>\n\n🔹 She needs <b>a lot of</b> time to finish the project.\n<i>(Unga loyihani tugatish uchun ko'p vaqt kerak.)</i>\n\n📝 <b>Keyingi qismlarda:</b>\nSeriyamizning davomida darak, inkor va so'roq gaplarda <b>some</b>, <b>any</b>, <b>much</b>, <b>many</b>, <b>few</b> hamda <b>little</b> so'zlarining ishlatilish qoidalarini batafsil ko'rib chiqamiz. Bizni kuzatib boring!"
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "topic": "Present Continuous for future (rejalashtirilgan kelajak tadbirlar uchun)",
+      "parts": {
+        "1": "🇬🇧 <b>Present Continuous for future</b> (1/5-qism)\n\n📌 Bugun biz <b>Present Continuous</b> zamonining juda muhim va amaliyotda ko'p uchraydigan vazifasini ko'rib chiqamiz. Odatda bu zamon ayni damda sodir bo'layotgan ish-harakatlar uchun ishlatiladi. Lekin uni <b>kelajakda rejalashtirilgan</b> va aniq vaqti belgilangan tadbirlar uchun ham qo'llashimiz mumkin. Masalan, boshqalar bilan kelishilgan, chiptasi olingan yoki jadvalga kiritilgan rejalarni ifodalashda aynan ushbu grammatik shakl ishlatiladi.\n\n💡 Qoidaga oid sodda misollar:\n\n• I <b>am meeting</b> my friends tonight.\n(Men bugun kechqurun do'stlarim bilan <i>uchrashyapman</i>.)\n\n• We <b>are flying</b> to Tashkent tomorrow morning.\n(Biz ertaga ertalab Toshkentga <i>uchib ketyapmiz</i>.)\n\n📝 Bu ushbu mavzu bo'yicha turkum postlarimizning birinchi qismi edi. Keyingi qismlarda bu qoida bo'yicha <b>darak</b>, <b>inkor</b> va <b>so'roq</b> gaplar tuzilishini batafsil o'rganamiz. Bizni kuzatib boring!"
       }
     }
   ]
