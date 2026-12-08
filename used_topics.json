@@ -1,30 +1,7 @@
 {
   "topics": {
     "grammar_daily_topic": [
-      "Reported speech - Questions (savol gaplarni ko'chirish)",
-      "Might, May (ehtimollik uchun)",
-      "Adverbs and adverbial phrases (tarz, chastota, vaqt, joy ifodalari)",
-      "Second Conditional (hozir yoki kelajakdagi xayoliy vaziyatlar uchun)",
-      "Passive voice - hozirgi va o'tmish zamonlardagi asosiy qurilmalar",
-      "Will (bashorat, qaror va va'dalar uchun)",
-      "Yes/No questions va Wh-questions (ha/yo'q va so'roq savollari)",
-      "Reported speech - Statements (say va tell bilan gaplarni ko'chirish)",
-      "Going to (rejalar va niyatlar uchun)",
-      "Past Continuous (o'tmishdagi davom etayotgan harakatlar uchun)",
-      "Can, Could (qobiliyat, imkoniyat va ruxsat uchun)",
-      "Past Simple (tugallangan o'tmish harakatlari uchun)",
-      "Relative clauses - Defining va Non-defining (who, which, that bilan)",
-      "Present Continuous (hozir davom etayotgan harakatlar uchun)",
-      "Past Perfect (o'tmish voqealar tartibini ko'rsatish uchun)",
-      "Comparatives and Superlatives - muntazam va notartib shakllar",
-      "Must, Have to (majburiyat uchun)",
-      "First Conditional (kelajakdagi real vaziyatlar uchun)",
-      "Should (maslahat uchun)",
-      "Present Perfect (hozirgi vaqt bilan bog'liq o'tmish harakatlari uchun)",
-      "Tag questions (qo'shimcha savollar - isn't it?, don't they?)",
-      "Present Simple (oddiy hozirgi zamon - odatlar va faktlar uchun)",
-      "Quantifiers (some, any, much, many, a lot of, few, little va boshqalar)",
-      "Present Continuous for future (rejalashtirilgan kelajak tadbirlar uchun)"
+      "Yes/No questions va Wh-questions (ha/yo'q va so'roq savollari)"
     ],
     "topic_vocab": [
       "People & Personality (Insonlar va xarakter)",
@@ -103,11 +80,11 @@
     ]
   },
   "grammar_daily": {
-    "date": "2026-12-08",
-    "topic": "Present Continuous for future (rejalashtirilgan kelajak tadbirlar uchun)",
-    "part": 3,
-    "video_url": "https://www.youtube.com/watch?v=QqxdZzOorAU",
-    "cycle_complete_today": true
+    "date": "2026-12-09",
+    "topic": "Yes/No questions va Wh-questions (ha/yo'q va so'roq savollari)",
+    "part": 1,
+    "video_url": "https://www.youtube.com/watch?v=YIkewDhlSwQ",
+    "cycle_complete_today": false
   },
   "grammar_archive": [
     {
@@ -771,6 +748,13 @@
         "1": "🇬🇧 <b>Present Continuous for future</b> (1/5-qism)\n\n📌 Bugun biz <b>Present Continuous</b> zamonining juda muhim va amaliyotda ko'p uchraydigan vazifasini ko'rib chiqamiz. Odatda bu zamon ayni damda sodir bo'layotgan ish-harakatlar uchun ishlatiladi. Lekin uni <b>kelajakda rejalashtirilgan</b> va aniq vaqti belgilangan tadbirlar uchun ham qo'llashimiz mumkin. Masalan, boshqalar bilan kelishilgan, chiptasi olingan yoki jadvalga kiritilgan rejalarni ifodalashda aynan ushbu grammatik shakl ishlatiladi.\n\n💡 Qoidaga oid sodda misollar:\n\n• I <b>am meeting</b> my friends tonight.\n(Men bugun kechqurun do'stlarim bilan <i>uchrashyapman</i>.)\n\n• We <b>are flying</b> to Tashkent tomorrow morning.\n(Biz ertaga ertalab Toshkentga <i>uchib ketyapmiz</i>.)\n\n📝 Bu ushbu mavzu bo'yicha turkum postlarimizning birinchi qismi edi. Keyingi qismlarda bu qoida bo'yicha <b>darak</b>, <b>inkor</b> va <b>so'roq</b> gaplar tuzilishini batafsil o'rganamiz. Bizni kuzatib boring!",
         "2": "📌 <b>Present Continuous: Kelajak rejalari uchun</b> (2/5-qism)\n\nBugun ushbu zamonda <b>darak gap</b> (affirmative) tuzish va kelajakdagi aniq rejalashtirilgan tadbirlarni to'g'ri ifodalashni o'rganamiz.\n\n📖 <b>Darak gap formulasi:</b>\n\n<b>Subject + am / is / are + Verb-ing</b>\n\n• <b>I</b> + <b>am</b> (<i>I'm</i>)\n• <b>He / She / It</b> + <b>is</b> (<i>He's / She's / It's</i>)\n• <b>We / You / They</b> + <b>are</b> (<i>We're / You're / They're</i>)\n\n💬 <b>Misollar:</b>\n\n1. <i>I <b>am meeting</b> my boss tomorrow morning.</i>\n(Men ertaga ertalab boshlig'im bilan <b>uchrashyabman</b>.)\n\n2. <i>She <b>is flying</b> to London next Monday.</i>\n(U kelasi dushanba kuni Londonga <b>uchib ketyapti</b>.)\n\n3. <i>We <b>are having</b> a dinner together tonight.</i>\n(Biz bugun kechqurun birga kechki ovqat <b>yeyapmiz</b>.)\n\n4. <i>They <b>are moving</b> to a new house next week.</i>\n(Ular keyingi hafta yangi uyga <b>ko'chib o'tyapti</b>.)\n\n💡 <b>Muhim eslatma:</b>\n\nPresent Continuous zamonini kelajak uchun ishlatganda, albatta gapda <b>tomorrow</b>, <b>next week</b> yoki <b>tonight</b> kabi vaqt ko'rsatkichlari bo'lishi kerak. Aks holda, tinglovchi siz hozir bajarilayotgan harakat haqida gapiryapsiz deb o'ylashi mumkin.",
         "3": "📌 <b>Present Continuous: Kelajak uchun inkor gaplar</b> (3/5-qism)\n\n📖 Kelajakda bajarilmaydigan, bekor qilingan yoki rejalashtirilmagan ish-harakatlar haqida gapirganda Present Continuous zamonining <b>inkor shakli</b>dan foydalanamiz.\n\n⚙️ <b>Inkor gap formulasi:</b>\n<b>Subject + am / is / are + not + Verb-ing</b>\n\nQisqartma shakllari:\n🔹 <b>is not</b> = <b>isn't</b>\n🔹 <b>are not</b> = <b>aren't</b>\n🔹 <b>am not</b> (faqat <i>I'm not</i> ko'rinishida qisqaradi)\n\n💬 <b>Misollar:</b>\n\n🔹 I <b>am not working</b> this Saturday.\n— Men bu shanba kuni <i>ishlamayman</i> (rejamda yo'q).\n\n🔹 She <b>isn't flying</b> to London tomorrow.\n— U ertaga Londonga <i>uchib ketmayapti</i> (rejasi bekor bo'lgan).\n\n🔹 We <b>aren't meeting</b> the clients on Friday.\n— Biz juma kuni mijozlar bilan <i>uchrashmaymiz</i>.\n\n🔹 They <b>aren't moving</b> to a new house next week.\n— Ular keyingi hafta yangi uyga <i>ko'chib o'tishmayapti</i>.\n\n❗ <b>Tez-tez uchraydigan xato:</b>\nAniq rejalashtirilgan kelajak haqida gapirganda Present Simple inkoridan emas, balki Present Continuous inkoridan foydalaning. Masalan, \"I <b>don't work</b> tomorrow\" emas, balki \"I <b>am not working</b> tomorrow\" deyish grammatik jihatdan to'g'ri bo'ladi."
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "topic": "Yes/No questions va Wh-questions (ha/yo'q va so'roq savollari)",
+      "parts": {
+        "1": "📌 <b>Ingliz tilida savol berish san'ati: Yes/No va Wh-questions</b> (1/5-qism)\n\nIngliz tilida samarali muloqot qilishning eng muhim bosqichi to'g'ri savol bera olishdir. Ingliz tilidagi barcha savollar asosan ikki katta guruhga bo'linadi: <b>Yes/No questions</b> (ha/yo'q savollari) va <b>Wh-questions</b> (maxsus so'roq savollari). <b>Yes/No questions</b> faqat \"ha\" yoki \"yo'q\" degan javobni talab qiladigan sodda savollardir. <b>Wh-questions</b> esa suhbatdoshdan aniqroq ma'lumot olish uchun ishlatilib, <b>What</b>, <b>Where</b>, <b>Why</b> kabi so'roq so'zlari bilan boshlanadi.\n\n📖 <b>Misollar:</b>\n\n• <b>Are you ready?</b> — <i>Siz tayyormisiz?</i> (<b>Yes/No question</b>)\n\n• <b>What is your name?</b> — <i>Ismingiz nima?</i> (<b>Wh-question</b>)\n\n💡 <b>Keyingi darslarda nimalarni o'rganamiz?</b>\n\nUshbu 5 qismli seriyamizning keyingi darslarida savol gaplarning tuzilishi, yordamchi fe'llarning o'rni hamda turli zamonlarda to'g'ri savol tuzish qoidalarini batafsil ko'rib chiqamiz. Kanalimizni kuzatib boring!"
       }
     }
   ]
