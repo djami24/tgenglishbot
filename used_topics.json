@@ -82,7 +82,7 @@
   "grammar_daily": {
     "date": "2026-12-09",
     "topic": "Yes/No questions va Wh-questions (ha/yo'q va so'roq savollari)",
-    "part": 1,
+    "part": 2,
     "video_url": "https://www.youtube.com/watch?v=YIkewDhlSwQ",
     "cycle_complete_today": false
   },
@@ -754,7 +754,8 @@
       "date": "2026-12-09",
       "topic": "Yes/No questions va Wh-questions (ha/yo'q va so'roq savollari)",
       "parts": {
-        "1": "📌 <b>Ingliz tilida savol berish san'ati: Yes/No va Wh-questions</b> (1/5-qism)\n\nIngliz tilida samarali muloqot qilishning eng muhim bosqichi to'g'ri savol bera olishdir. Ingliz tilidagi barcha savollar asosan ikki katta guruhga bo'linadi: <b>Yes/No questions</b> (ha/yo'q savollari) va <b>Wh-questions</b> (maxsus so'roq savollari). <b>Yes/No questions</b> faqat \"ha\" yoki \"yo'q\" degan javobni talab qiladigan sodda savollardir. <b>Wh-questions</b> esa suhbatdoshdan aniqroq ma'lumot olish uchun ishlatilib, <b>What</b>, <b>Where</b>, <b>Why</b> kabi so'roq so'zlari bilan boshlanadi.\n\n📖 <b>Misollar:</b>\n\n• <b>Are you ready?</b> — <i>Siz tayyormisiz?</i> (<b>Yes/No question</b>)\n\n• <b>What is your name?</b> — <i>Ismingiz nima?</i> (<b>Wh-question</b>)\n\n💡 <b>Keyingi darslarda nimalarni o'rganamiz?</b>\n\nUshbu 5 qismli seriyamizning keyingi darslarida savol gaplarning tuzilishi, yordamchi fe'llarning o'rni hamda turli zamonlarda to'g'ri savol tuzish qoidalarini batafsil ko'rib chiqamiz. Kanalimizni kuzatib boring!"
+        "1": "📌 <b>Ingliz tilida savol berish san'ati: Yes/No va Wh-questions</b> (1/5-qism)\n\nIngliz tilida samarali muloqot qilishning eng muhim bosqichi to'g'ri savol bera olishdir. Ingliz tilidagi barcha savollar asosan ikki katta guruhga bo'linadi: <b>Yes/No questions</b> (ha/yo'q savollari) va <b>Wh-questions</b> (maxsus so'roq savollari). <b>Yes/No questions</b> faqat \"ha\" yoki \"yo'q\" degan javobni talab qiladigan sodda savollardir. <b>Wh-questions</b> esa suhbatdoshdan aniqroq ma'lumot olish uchun ishlatilib, <b>What</b>, <b>Where</b>, <b>Why</b> kabi so'roq so'zlari bilan boshlanadi.\n\n📖 <b>Misollar:</b>\n\n• <b>Are you ready?</b> — <i>Siz tayyormisiz?</i> (<b>Yes/No question</b>)\n\n• <b>What is your name?</b> — <i>Ismingiz nima?</i> (<b>Wh-question</b>)\n\n💡 <b>Keyingi darslarda nimalarni o'rganamiz?</b>\n\nUshbu 5 qismli seriyamizning keyingi darslarida savol gaplarning tuzilishi, yordamchi fe'llarning o'rni hamda turli zamonlarda to'g'ri savol tuzish qoidalarini batafsil ko'rib chiqamiz. Kanalimizni kuzatib boring!",
+        "2": "📌 <b>Yes/No va Wh-questions</b>: Darak gap tuzilishi (2/5-qism)\n\nSavollarni to'g'ri shakllantirishni o'rganishdan oldin, ingliz tilidagi <b>darak gap</b> (affirmative sentence) tuzilishini mukammal bilib olishimiz zarur. Chunki har qanday savol darak gap negizida hosil bo'ladi.\n\n📖 Darak gapning asosiy formulasi:\n<b>Subject + Auxiliary Verb + Main Verb + Object</b>\n(Ega + Yordamchi fe'l + Asosiy fe'l + To'ldiruvchi)\n\n📝 Misollarni ko'rib chiqamiz:\n\n🔹 <b>You are</b> studying English now.\n(Siz hozir ingliz tilini o'rganyapsiz.)\n\n🔹 <b>She has</b> completed the task.\n(U topshiriqni bajarib bo'ldi.)\n\n🔹 <b>They live</b> in Tashkent.\n(Ular Toshkentda yashashadi.)\n\n🔹 <b>We can</b> solve this problem easily.\n(Biz bu muammoni osongina hal qila olamiz.)\n\n❗ <b>Keng tarqalgan xato:</b>\nO'zbek tilidan farqli o'laroq, ingliz tilida so'z tartibi juda qat'iy. Darak gapda <b>Ega</b> (Subject) har doim fe'ldan oldin kelishi shart. Keyingi darsimizda ushbu ega va fe'lning o'rnini almashtirish orqali <b>Yes/No</b> savollarini hosil qilishni ko'rib chiqamiz."
       }
     }
   ]
