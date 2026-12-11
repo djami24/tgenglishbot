@@ -79,7 +79,7 @@
   "grammar_daily": {
     "date": "2026-12-11",
     "topic": "Should (maslahat uchun)",
-    "part": 1,
+    "part": 2,
     "video_url": "https://www.youtube.com/watch?v=POFfLs0Uaio",
     "cycle_complete_today": false
   },
@@ -773,7 +773,8 @@
       "date": "2026-12-11",
       "topic": "Should (maslahat uchun)",
       "parts": {
-        "1": "📌 <b>Should</b> modali: Maslahat berishni o'rganamiz! (1/5-qism)\n\n💡 Kundalik muloqotda kimgadir do'stona <b>maslahat berish</b> yoki biror ishni qilish <b>to'g'ri va maqsadga muvofiq</b> ekanligini aytish uchun biz <b>should</b> modal fe'lidan foydalanamiz. Bu so'z o'zbek tiliga ko'pincha <i>\"-ishi kerak\"</i> yoki <i>\"-sa yaxshi bo'lardi\"</i> deb tarjima qilinadi. U qat'iy majburiyat emas, balki shunchaki yaxshi tavsiya bildiradi. Masalan, toliqib qolgan do'stingizga biroz dam olishni taklif qilmoqchi bo'lsangiz, ushbu modaldan foydalanasiz.\n\n📖 <b>Misollar:</b>\n\n🗣️ You <b>should drink</b> more water.\n(Siz ko'proq suv <i>ichishingiz kerak</i>.)\n\n🗣️ He <b>should rest</b> a little.\n(U biroz <i>dam olsa yaxshi bo'lardi</i>.)\n\n📝 Bugungi kirish qismida ushbu modalning vazifasini ko'rib chiqdik. Keyingi qismlarda <b>should</b> yordamida darak, inkor va so'roq gaplarni qanday to'g'ri tuzishni batafsil o'rganamiz. Bizni kuzatib boring!"
+        "1": "📌 <b>Should</b> modali: Maslahat berishni o'rganamiz! (1/5-qism)\n\n💡 Kundalik muloqotda kimgadir do'stona <b>maslahat berish</b> yoki biror ishni qilish <b>to'g'ri va maqsadga muvofiq</b> ekanligini aytish uchun biz <b>should</b> modal fe'lidan foydalanamiz. Bu so'z o'zbek tiliga ko'pincha <i>\"-ishi kerak\"</i> yoki <i>\"-sa yaxshi bo'lardi\"</i> deb tarjima qilinadi. U qat'iy majburiyat emas, balki shunchaki yaxshi tavsiya bildiradi. Masalan, toliqib qolgan do'stingizga biroz dam olishni taklif qilmoqchi bo'lsangiz, ushbu modaldan foydalanasiz.\n\n📖 <b>Misollar:</b>\n\n🗣️ You <b>should drink</b> more water.\n(Siz ko'proq suv <i>ichishingiz kerak</i>.)\n\n🗣️ He <b>should rest</b> a little.\n(U biroz <i>dam olsa yaxshi bo'lardi</i>.)\n\n📝 Bugungi kirish qismida ushbu modalning vazifasini ko'rib chiqdik. Keyingi qismlarda <b>should</b> yordamida darak, inkor va so'roq gaplarni qanday to'g'ri tuzishni batafsil o'rganamiz. Bizni kuzatib boring!",
+        "2": "📌 Grammatika: <b>Should</b> yordamida darak gap tuzilishi (2/5-qism)\n\n📖 Ingliz tilida <b>should</b> (kerak / lozim) modal fe'li vositasida maslahat yoki tavsiya berish uchun darak gaplar quyidagi formula bo'yicha tuziladi:\n\n💡 <b>Subject + should + Verb 1 (asosiy fe'l)</b>\n\n🗣️ Amaliyot uchun misollar:\n\n• <b>You should sleep</b> earlier to rest well.\n<i>Yaxshi dam olish uchun vaqliroq uxlashingiz kerak.</i>\n\n• <b>He should drink</b> more water during the day.\n<i>U kun davomida ko'proq suv ichishi lozim.</i>\n\n• <b>We should visit</b> our grandparents this weekend.\n<i>Biz bu dam olish kunlarida buva-buvimizni borib ko'rishimiz kerak.</i>\n\n• <b>She should study</b> harder for the English exam.\n<i>U ingliz tili imtihoni uchun yaxshiroq tayyorlanishi kerak.</i>\n\n❗ Muhim eslatma: <b>Should</b> modal fe'lidan keyin hech qachon <b>to</b> yuklamasi ishlatilmaydi va fe'lga hech qanday <b>-s</b> yoki <b>-ed</b> kabi qo'shimchalar qo'shilmaydi. \n\n✅ To'g'ri: He <b>should go</b> home.\n❌ Noto'g'ri: He <i>should to go</i> yoki He <i>should goes</i>."
       }
     }
   ]
