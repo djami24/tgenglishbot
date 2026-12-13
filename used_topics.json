@@ -4,7 +4,8 @@
       "Yes/No questions va Wh-questions (ha/yo'q va so'roq savollari)",
       "Quantifiers (some, any, much, many, a lot of, few, little va boshqalar)",
       "Should (maslahat uchun)",
-      "Past Simple (tugallangan o'tmish harakatlari uchun)"
+      "Past Simple (tugallangan o'tmish harakatlari uchun)",
+      "Tag questions (qo'shimcha savollar - isn't it?, don't they?)"
     ],
     "topic_vocab": [
       "People & Personality (Insonlar va xarakter)",
@@ -85,10 +86,10 @@
     ]
   },
   "grammar_daily": {
-    "date": "2026-12-12",
-    "topic": "Past Simple (tugallangan o'tmish harakatlari uchun)",
-    "part": 4,
-    "video_url": "https://www.youtube.com/watch?v=MI3S3kdkofo",
+    "date": "2026-12-13",
+    "topic": "Tag questions (qo'shimcha savollar - isn't it?, don't they?)",
+    "part": 1,
+    "video_url": "https://www.youtube.com/watch?v=YTbGMGcyLPo",
     "cycle_complete_today": false
   },
   "grammar_archive": [
@@ -796,6 +797,13 @@
         "2": "📌 <b>Past Simple</b>: Darak gap tuzilishi (2/5-qism)\n\n📖 Bugun o'tmishda tugallangan harakatlarni ifodalovchi <b>Past Simple</b> zamonida darak gaplar tuzishni ko'rib chiqamiz.\n\n💡 <b>Darak gap formulasi:</b>\n\n<b>Subject + V-ed / V2</b>\n\n🗣️ <b>Misollar:</b>\n\n• I <b>visited</b> my grandparents yesterday. — Men kecha buvi-bobomni <b>ziyorat qildim</b>.\n• She <b>bought</b> a new phone last week. — U o'tgan hafta yangi telefon <b>sotib oldi</b>.\n• They <b>played</b> football in the afternoon. — Ular tushdan keyin futbol <b>o'ynashdi</b>.\n• We <b>watched</b> a great movie two days ago. — Biz ikki kun oldin ajoyib film <b>tomosha qildik</b>.\n\n❗ <b>Muhim eslatma:</b>\n\nTo'g'ri fe'llarga (regular verbs) shunchaki <b>-ed</b> qo'shimchasi qo me'shiladi (masalan: <i>work ➔ worked</i>). Noto'g'ri fe'llarning (irregular verbs) esa 2-shakli ishlatiladi (masalan: <i>go ➔ went</i>). Esda tuting, darak gaplarda <b>did</b> yordamchi fe'li ishlatilmaydi.",
         "3": "📌 <b>Past Simple</b>: Inkor gaplar tuzish (3/5-qism)\n\n📖 O'tmishda sodir <b>bo'lmagan</b> harakat va voqealarni aytish uchun <b>Past Simple</b> ning inkor shaklidan foydalanamiz.\n\n🔤 <b>Inkor gap formulasi:</b>\n<b>Subject + didn't (did not) + V1 (asosiy fe'l)</b>\n\n📝 <b>Misollar:</b>\n\n🗣️ I <b>didn't watch</b> TV yesterday.\n<i>(Men kecha televizor ko'rmadim.)</i>\n\n🗣️ She <b>didn't go</b> to school last Monday.\n<i>(U o'tgan dushanba kuni maktabga bormadi.)</i>\n\n🗣️ We <b>didn't buy</b> a new car last year.\n<i>(Biz o'tgan yili yangi mashina sotib olmadik.)</i>\n\n🗣️ They <b>didn't finish</b> the project on time.\n<i>(Ular loyihani o'z vaqtida tugatishmadi.)</i>\n\n❗ <b>Tez-tez uchraydigan xato:</b>\n<b>Didn't</b> yordamchi fe'li ishlatilganda asosiy fe'l o'tmish zamon shaklida emas, balki har doim <b>boshlang'ich shaklda (V1)</b> kelishi shart. Fe'lga <i>-ed</i> qo'shimchasini qo meymiz yoki uni <i>V2</i> shakliga o'tkazmaymiz.\n\n❌ <i>I didn't went there.</i>\n✅ <b>I didn't go there.</b>",
         "4": "📌 <b>Past Simple: So'roq gaplar</b> (4/5-qism)\n\n📖 O'tmishda sodir bo'lgan harakatlar haqida savol berish uchun <b>did</b> yordamchi fe'lidan foydalanamiz. So'roq gapda asosiy fe'l har doim o'zining <b>boshlang'ich shakliga (V1)</b> qaytadi.\n\n🔤 <b>1. Umumiy so'roq gaplar (Yes/No questions):</b>\n<b>Did</b> + ega + <b>V1</b> (fe'lning boshlang'ich shakli) ... ?\n\n🔤 <b>2. Maxsus so'roq gaplar (Wh- questions):</b>\n<b>Wh-so'z</b> (What, Where, When...) + <b>did</b> + ega + <b>V1</b> ... ?\n\n🗣️ <b>Misollar bilan ko'rib chiqamiz:</b>\n\n✅ <b>Did you watch</b> the new movie yesterday?\n(Kecha yangi kinoni <i>ko'rdingizmi</i>?)\n\n✅ <b>Did she call</b> you this morning?\n(U bugun ertalab sizga <i>qo'ng'iroq qildimi</i>?)\n\n✅ <b>Where did you go</b> last weekend?\n(O'tgan dam olish kunlarida <i>qayerga bordingiz</i>?)\n\n✅ <b>What time did they arrive</b> at the airport?\n(Ular aeroportga soat nechada <i>yetib kelishdi</i>?)\n\n💡 <b>Muhim eslatma:</b> So'roq gapda <b>did</b> yordamchi fe'li kelgani uchun asosiy fe'lga <b>-ed</b> qo'shimchasi qo'shilmaydi va fe'lning o'tmish shakli (V2) ishlatilmaydi. Masalan: <i>Did you go?</i> (to'g'ri), <i>Did you went?</i> (noto'g'ri)."
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "topic": "Tag questions (qo'shimcha savollar - isn't it?, don't they?)",
+      "parts": {
+        "1": "🇬🇧 <b>Tag Questions</b> — Qo'shimcha savollar (1/5-qism)\n\n📌 <b>Tag questions</b> — bu darak yoki inkor gaplarning oxiriga qo'shiladigan va suhbatdoshdan fikrni tasdiqlashni so'rash uchun ishlatiladigan qisqa savollardir. O'zbek tilida ular ko'pincha <i>\"shunday emasmi?\"</i>, <i>\"to'g'rimi?\"</i> yoki <i>\"a?\"</i> kabi iboralarga to'g'ri keladi. Ingliz tilida so'zlashuvchilar bu birikmalardan muloqotni samimiyroq qilish va suhbatdoshning roziligini olish uchun juda keng foydalanishadi. Ushbu savollar har doim asosiy gapning zamoni va yordamchi fe'liga mos shakllanadi.\n\n💡 Keling, dastlabki oddiy misollarni ko'rib chiqamiz:\n\n• You like coffee, <b>don't you?</b> — Siz kofeni yaxshi ko'rasiz, <i>shunday emasmi?</i>\n• She is very smart, <b>isn't she?</b> — U juda aqlli, <i>to'g'rimi?</i>\n\n📝 Bu grammatik seriyamizning kirish qismi edi. Keyingi qismlarda darak va inkor gaplarda <b>qo'shimcha savol</b> yasash qoidalari hamda alohida holatlarni birma-bir ko'rib chiqamiz. Kanallni kuzatib boring!"
       }
     }
   ]
