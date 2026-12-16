@@ -7,7 +7,8 @@
       "Past Simple (tugallangan o'tmish harakatlari uchun)",
       "Tag questions (qo'shimcha savollar - isn't it?, don't they?)",
       "Past Continuous (o'tmishdagi davom etayotgan harakatlar uchun)",
-      "Must, Have to (majburiyat uchun)"
+      "Must, Have to (majburiyat uchun)",
+      "Present Continuous (hozir davom etayotgan harakatlar uchun)"
     ],
     "topic_vocab": [
       "People & Personality (Insonlar va xarakter)",
@@ -81,10 +82,10 @@
     ]
   },
   "grammar_daily": {
-    "date": "2026-12-15",
-    "topic": "Must, Have to (majburiyat uchun)",
-    "part": 4,
-    "video_url": "https://www.youtube.com/watch?v=-BN9rZg2pQk",
+    "date": "2026-12-16",
+    "topic": "Present Continuous (hozir davom etayotgan harakatlar uchun)",
+    "part": 1,
+    "video_url": "https://www.youtube.com/watch?v=UAWev8H7Hos",
     "cycle_complete_today": false
   },
   "grammar_archive": [
@@ -823,6 +824,13 @@
         "2": "📌 <b>Must va Have to: Darak gaplar</b> (2/5-qism)\n\nBugungi darsimizda ushbu modal fe'llarning <b>darak gap</b>da (affirmative) qanday tuzilishini o'rganamiz.\n\n📖 <b>Darak gap formulasi:</b>\n\n• <b>Subject + must + V1</b>\n<i>(<b>Must</b> barcha egalar uchun bir xil shaklda ishlatiladi)</i>\n\n• <b>Subject + have to / has to + V1</b>\n<i>(I, You, We, They uchun <b>have to</b>; He, She, It uchun <b>has to</b> ishlatiladi)</i>\n\n📝 <b>Misollar:</b>\n\n1. <b>I must study</b> hard for the final exam.\n<i>(Men yakuniy imtihon uchun qunt bilan o'qishim shart.)</i>\n\n2. <b>You must wear</b> a uniform at school.\n<i>(Maktabda forma kiyishingiz shart.)</i>\n\n3. <b>We have to start</b> our work at 8:00 AM.\n<i>(Biz ishni ertalab soat 8:00 da boshlashimiz kerak.)</i>\n\n4. <b>She has to prepare</b> the report today.\n<i>(U bugun hisobotni tayyorlashi kerak.)</i>\n\n💡 <b>Muhim eslatma:</b>\n<b>Must</b> fe'lidan keyin hech qachon <b>to</b> yuklamasi ishlatilmaydi. Masalan, <i>I must to go</i> deyish grammatik <b>xato</b> hisoblanadi, to'g'ri shakli — <b>I must go</b>.",
         "3": "📌 <b>Must</b> va <b>Have to</b>: Inkor shakllari (3/5-qism)\n\nDarak gapda bu fe'llar o'xshash bo'lsa-da, inkor shaklida ularning ma'nosi <b>butunlay ajralib ketadi</b>. Shu sababli ularni to'g'ri qo mezonlar bo'yicha ajratib olish juda muhim.\n\n📖 <b>Qoida va formulalar:</b>\n\n1. Majburiyat yo'qligi (qilish <b>shart emas</b>):\n<b>Subject + don't / doesn't + have to + V1</b>\n\n2. Qat'iy taqiq (qilish <b>mumkin emas</b>):\n<b>Subject + mustn't + V1</b>\n\n🗣️ <b>Misollar:</b>\n\n• You <b>don't have to</b> wake up early tomorrow.\n<i>(Ertaga barvaqt turishingiz <b>shart emas</b> — dam olish kuni.)</i>\n\n• She <b>doesn't have to</b> buy a textbook.\n<i>(U darslik sotib olishi <b>shart emas</b> — kutubxonada bor.)</i>\n\n• You <b>mustn't</b> park your car here.\n<i>(Mashinangizni bu yerga qo'yish <b>mumkin emas</b> — bu taqiqlangan.)</i>\n\n• Students <b>mustn't</b> use phones during the test.\n<i>(Talabalar test paytida telefondan foydalanishlari <b>mumkin emas</b>.)</i>\n\n❗ <b>Muhim eslatma:</b>\n<b>Don't have to</b> qullanilganda sizda tanlov bo'ladi (qilsangiz ham, qilmasangiz ham bo'laveradi). Lekin <b>mustn't</b> ishlatilganda hech qanday tanlov yo'q — bu qoida yoki qat'iy <b>taqiq</b> hisoblanadi.",
         "4": "📌 <b>Grammar Time:</b> Must va Have to (4/5-qism)\n\nIngliz tilida majburiyat haqida so'roq berganda asosan <b>have to</b> iborasidan foydalaniladi.\n\n❓ <b>Umumiy so'roq (Yes/No) formulasi:</b>\n<b>Do / Does / Did + ega + have to + V1...?</b>\n\n❓ <b>Maxsus so'roq (Wh-) formulasi:</b>\n<b>Wh-so'z + do / does / did + ega + have to + V1...?</b>\n\n🗣️ <b>Misollar:</b>\n\n• <b>Do you have to</b> leave so early today?\n(Bugun shunchalik vaqtli ketishingiz <i>kerakmi</i>?)\n\n• <b>Does he have to</b> wear a suit at work?\n(U ishda kostyum-shim kiyishi <i>shartmi</i>?)\n\n• <b>Why do we have to</b> wait for them in the rain?\n(Nega biz ularni yomg'irda kutishimiz <i>kerak</i>?)\n\n• <b>Must I</b> fill out this form right now?\n(Men ushbu blankani hoziroq to'ldirishim <i>shartmi</i>?)\n\n💡 <b>Qisqa eslatma:</b> So'roq gaplarda <b>Must I...?</b> shakli juda rasmiy va kamdan-kam qo me'yorida ishlatiladi. Zamonaviy so'zlashuvda har doim <b>Do I have to...?</b> iborasidan foydalanganingiz ma'qul."
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "topic": "Present Continuous (hozir davom etayotgan harakatlar uchun)",
+      "parts": {
+        "1": "🇬🇧 <b>Present Continuous</b>: Hozir davom etayotgan harakatlar (1/5-qism)\n\n📌 Bugun siz bilan ingliz tilidagi eng muhim grammatik mavzulardan biri — <b>Present Continuous</b> (Hozirgi davomli zamon) haqida gaplashamiz.\n\n💡 Ushbu zamon ayni <b>so'zlanayotgan lahzada</b>, ya'ni aynan hozir sodir bo'layotgan harakatlarni ifodalash uchun ishlatiladi. Masalan, siz hozir ushbu matnni <b>o'qiyapsiz</b>, men esa uni siz uchun <b>yozayapman</b>.\n\n📖 Ushbu zamonni gapda tanib olishga <b>now</b> (hozir), <b>at the moment</b> (ayni damda) va <b>right now</b> (aynan hozir) kabi ko'rsatkich so'zlar yordam beradi.\n\n🗣️ <b>Misollar:</b>\n\n• I am <b>reading</b> a post now. — Men hozir postni <i>o'qiyapman</i>.\n• She is <b>listening</b> to music at the moment. — U ayni damda musiqa <i>eshityapti</i>.\n\n📝 Keyingi qismlarda ushbu zamonda darak, inkor va so'roq gaplarni tuzish qoidalarini batafsil o'rganamiz. Kanalimizni kuzatib boring!"
       }
     }
   ]
