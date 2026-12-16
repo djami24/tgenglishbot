@@ -8,7 +8,8 @@
       "Tag questions (qo'shimcha savollar - isn't it?, don't they?)",
       "Past Continuous (o'tmishdagi davom etayotgan harakatlar uchun)",
       "Must, Have to (majburiyat uchun)",
-      "Present Continuous (hozir davom etayotgan harakatlar uchun)"
+      "Present Continuous (hozir davom etayotgan harakatlar uchun)",
+      "Present Continuous for future (rejalashtirilgan kelajak tadbirlar uchun)"
     ],
     "topic_vocab": [
       "People & Personality (Insonlar va xarakter)",
@@ -85,10 +86,10 @@
     ]
   },
   "grammar_daily": {
-    "date": "2026-12-16",
-    "topic": "Present Continuous (hozir davom etayotgan harakatlar uchun)",
-    "part": 3,
-    "video_url": "https://www.youtube.com/watch?v=UAWev8H7Hos",
+    "date": "2026-12-17",
+    "topic": "Present Continuous for future (rejalashtirilgan kelajak tadbirlar uchun)",
+    "part": 1,
+    "video_url": "https://www.youtube.com/watch?v=QqxdZzOorAU",
     "cycle_complete_today": false
   },
   "grammar_archive": [
@@ -836,6 +837,13 @@
         "1": "🇬🇧 <b>Present Continuous</b>: Hozir davom etayotgan harakatlar (1/5-qism)\n\n📌 Bugun siz bilan ingliz tilidagi eng muhim grammatik mavzulardan biri — <b>Present Continuous</b> (Hozirgi davomli zamon) haqida gaplashamiz.\n\n💡 Ushbu zamon ayni <b>so'zlanayotgan lahzada</b>, ya'ni aynan hozir sodir bo'layotgan harakatlarni ifodalash uchun ishlatiladi. Masalan, siz hozir ushbu matnni <b>o'qiyapsiz</b>, men esa uni siz uchun <b>yozayapman</b>.\n\n📖 Ushbu zamonni gapda tanib olishga <b>now</b> (hozir), <b>at the moment</b> (ayni damda) va <b>right now</b> (aynan hozir) kabi ko'rsatkich so'zlar yordam beradi.\n\n🗣️ <b>Misollar:</b>\n\n• I am <b>reading</b> a post now. — Men hozir postni <i>o'qiyapman</i>.\n• She is <b>listening</b> to music at the moment. — U ayni damda musiqa <i>eshityapti</i>.\n\n📝 Keyingi qismlarda ushbu zamonda darak, inkor va so'roq gaplarni tuzish qoidalarini batafsil o'rganamiz. Kanalimizni kuzatib boring!",
         "2": "🇬🇧 <b>Present Continuous</b>: Darak gaplar (2/5)\n\n📌 <b>Darak gap shakli (Formula):</b>\n\n<b>Subject</b> + <b>am / is / are</b> + <b>Verb-ing</b>\n\n• <b>I</b> + <b>am</b> + <b>V-ing</b>\n• <b>He / She / It</b> + <b>is</b> + <b>V-ing</b>\n• <b>You / We / They</b> + <b>are</b> + <b>V-ing</b>\n\n📖 <b>Misollar:</b>\n\n• I <b>am reading</b> an interesting book right now.\n<i>(Men hozir qiziqarli kitob o'qiyapman.)</i>\n\n• She <b>is cooking</b> dinner in the kitchen.\n<i>(U oshxonada kechki ovqat pishiryapti.)</i>\n\n• They <b>are playing</b> football at the moment.\n<i>(Ular ayni damda futbol o'ynashyapti.)</i>\n\n• Look! It <b>is raining</b> outside.\n<i>(Qarang! Tashqarida yomg'ir yog'yapti.)</i>\n\n⚠️ <b>Tez-tez uchraydigan xato:</b>\n\nIngliz tilida gapirayotganda <b>am / is / are</b> yordamchi fe'lini tushirib qoldirmang. Masalan, <i>\"I working now\"</i> deyish <b>xato</b> hisoblanadi. \n\nTo'g'ri shakli: <i>\"I <b>am</b> working now.\"</i>",
         "3": "📌 <b>Present Continuous:</b> Inkor gaplar (3/5-qism)\n\nPresent Continuous zamonida inkor gap tuzish uchun <b>am / is / are</b> yordamchi fe'llaridan so'ng <b>not</b> inkor yuklamasi qo'yiladi.\n\n📐 <b>Inkor gap formulasi:</b>\n<b>Subject + am / is / are + not + V-ing</b>\n\nQisqartirilgan shakllari:\n• <b>am not</b> = <b>I'm not</b>\n• <b>is not</b> = <b>isn't</b>\n• <b>are not</b> = <b>aren't</b>\n\n🗣️ <b>Misollar:</b>\n\n• I <b>am not writing</b> an essay right now.\n(Men hozir insho <i>yozmayapman</i>.)\n\n• He <b>isn't sleeping</b> at the moment.\n(U ayni damda <i>uxlamayapti</i>.)\n\n• We <b>aren't watching</b> TV today.\n(Biz bugun televizor <i>ko'rmayapmiz</i>.)\n\n• They <b>aren't playing</b> football outside.\n(Ular tashqarida futbol <i>o'ynashmayapti</i>.)\n\n💡 <b>Ko'p uchraydigan xato:</b>\nInkor gaplarda <b>am / is / are</b> fe'lini tushirib qoldirmang! Masalan, \"<i>He not working</i>\" deyish <b>xato</b> hisoblanadi. Har doim \"He <b>isn't working</b>\" ko'rinishida to'g'ri yozing."
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "topic": "Present Continuous for future (rejalashtirilgan kelajak tadbirlar uchun)",
+      "parts": {
+        "1": "📌 Kelajakni rejalashtirish: <b>Present Continuous for Future</b> (1/5-qism)\n\n💡 Ingliz tilida kelajakda sodir bo'ladigan voqea-hodisalarni aytish uchun faqat <b>will</b> ko'makchi fe'lidan foydalanilmaydi. Agar siz biror ishni oldindan aniq <b>rejalashtirgan</b> va unga tayyorgarlik ko'rib qo'ygan bo'lsangiz, <b>Present Continuous</b> zamonidan foydalanasiz. Masalan, vaqti va joyi kelishib olingan uchrashuvlar hamda chiptalari sotib olingan safarlar uchun bu zamon eng to'g'ri tanlovdir. O'zbek tilida ham biz ba'zan <i>\"Ertaga Toshkentga ketyapman\"</i> deb hozirgi zamon shakli orqali kelajakdagi rejamizni ifodalaymiz.\n\n🗣️ Sodda misollarda ko'rib chiqamiz:\n\n• I am <b>meeting</b> my doctor tomorrow.\n(Men ertaga shifokorim bilan <b>uchrashyapman</b> — uchrashuv vaqti oldindan belgilangan).\n\n• We are <b>flying</b> to London next week.\n(Biz keyingi hafta Londonga <b>uchib ketyapmiz</b> — chiptalar allaqachon sotib olingan).\n\n📝 Bugun ushbu grammatik qoidaning umumiy mazmuni bilan tanishdik. Seriyamizning keyingi qismlarida <b>darak</b>, <b>inkor</b> va <b>so'roq</b> gaplar qanday tuzilishini bosqichma-bosqich ko'rib chiqamiz. Kanalni kuzatib boring!"
       }
     }
   ]
