@@ -9,7 +9,8 @@
       "Past Continuous (o'tmishdagi davom etayotgan harakatlar uchun)",
       "Must, Have to (majburiyat uchun)",
       "Present Continuous (hozir davom etayotgan harakatlar uchun)",
-      "Present Continuous for future (rejalashtirilgan kelajak tadbirlar uchun)"
+      "Present Continuous for future (rejalashtirilgan kelajak tadbirlar uchun)",
+      "Reported speech - Questions (savol gaplarni ko'chirish)"
     ],
     "topic_vocab": [
       "People & Personality (Insonlar va xarakter)",
@@ -88,10 +89,10 @@
     ]
   },
   "grammar_daily": {
-    "date": "2026-12-17",
-    "topic": "Present Continuous for future (rejalashtirilgan kelajak tadbirlar uchun)",
-    "part": 4,
-    "video_url": "https://www.youtube.com/watch?v=QqxdZzOorAU",
+    "date": "2026-12-18",
+    "topic": "Reported speech - Questions (savol gaplarni ko'chirish)",
+    "part": 1,
+    "video_url": "https://www.youtube.com/watch?v=eplQBhE0-Hg",
     "cycle_complete_today": false
   },
   "grammar_archive": [
@@ -849,6 +850,13 @@
         "2": "📌 Present Continuous: <b>Darak gaplar</b> (2/5-qism)\n\n💡 Kelajakda sodir bo'lishi <b>aniq rejalashtirilgan</b> hamda oldindan tayyorgarlik ko'rib qo'yilgan ish-harakatlar haqida gapirganda Present Continuous zamonining darak shakli ishlatiladi.\n\n📖 **Formula:**\n<b>Subject + am / is / are + Verb-ing</b>\n\n🗣️ **Misollar:**\n\n✅ I <b>am meeting</b> my doctor tomorrow at 3 PM.\n(Men ertaga soat 3 da shifokorim bilan <i>uchrashyapman</i>).\n\n✅ She <b>is flying</b> to London next Monday.\n(U kelasi dushanba kuni Londonga <i>uchib ketyapti</i>).\n\n✅ We <b>are having</b> a dinner party this Saturday.\n(Biz bu shanba kuni kechki ovqat bazmini <i>o'tkazyapmiz</i>).\n\n✅ They <b>are moving</b> to a new house next month.\n(Ular kelasi oy yangi uyga <i>ko'chib o'tyapti</i>).\n\n❗ **Muhim eslatma:**\nUshbu zamon kelajak ma'nosida kelganda, gapda albatta kelasi zamon ko'rsatgichi (<b>tomorrow</b>, <b>next week</b>, <b>this evening</b>) bo'lishi shart. Aks holda, harakat kelajakda emas, balki <b>ayni damda</b> sodir bo'layotgandek tushuniladi.",
         "3": "📌 <b>Present Continuous: Kelajak tadbirlari uchun inkor gaplar (3/5)</b>\n\n🗣️ Present Continuous zamonida kelajakda amalga oshmaydigan yoki bekor qilingan aniq rejalarni ifodalash uchun <b>inkor gaplar</b> ishlatiladi.\n\n📐 Inkor gap tuzilish formulasi:\n<b>Subject + am / is / are + not + V-ing</b>\n(qisqartirilgan shakli: <b>am not / isn't / aren't + V-ing</b>)\n\n📝 <b>Misollar:</b>\n\n• I <b>am not meeting</b> my boss tomorrow.\n<i>(Men ertaga boshlig'im bilan uchrashmayapman.)</i>\n\n• She <b>isn't coming</b> to the party this evening.\n<i>(U bugun kechqurun ziyofatga kelmayapti.)</i>\n\n• We <b>aren't flying</b> to London next week.\n<i>(Biz kelasi hafta Londonga uchmayapmiz.)</i>\n\n• They <b>aren't playing</b> football this weekend.\n<i>(Ular bu dam olish kunlari futbol o'ynashmayapti.)</i>\n\n💡 <b>Muhim eslatma:</b>\nOddiy zamon yordamchi fe'llari bo'lmish <b>don't / doesn't</b> shakllarini Present Continuous bilan aralashtirib yubormang. Kelajakdagi rejalashtirilgan inkor uchun faqat <b>am not / isn't / aren't</b> hamda fe'lning <b>-ing</b> shakli qo'llaniladi.",
         "4": "📌 <b>Present Continuous kelajak uchun: So'roq gaplar (4/5-qism)</b>\n\n💡 Kelajakda aniq rejalashtirilgan harakatlar haqida so'rash uchun <b>Present Continuous</b> zamonining so'roq shaklidan foydalanamiz.\n\n📝 <b>Tuzilish formulasi:</b>\n\n🔹 <b>Umumiy so'roq (Yes/No):</b>\n<b>Am / Is / Are + ega + V-ing...?</b>\n\n🔹 <b>Maxsus so'roq (Wh- questions):</b>\n<b>Wh-word + am / is / are + ega + V-ing...?</b>\n\n🗣️ <b>Misollar:</b>\n\n• <b>Are you playing</b> football with us this weekend?\n(Bu dam olish kunlari biz bilan futbol o'ynaysizmi?)\n\n• <b>Is she leaving</b> for Tashkent tomorrow morning?\n(U ertaga ertalab Toshkentga jo'nab ketyaptimi?)\n\n• <b>Where are you meeting</b> your friends tonight?\n(Bugun kechqurun do'stlaringiz bilan qayerda uchrashasiz?)\n\n• <b>What time is he coming</b> to the party?\n(U ziyofatga soat nechada kelyapti?)\n\n❗ <b>Eslatma:</b> So'roq berayotganda gapda kelajak vaqtini bildiruvchi so'zlar (<b>tomorrow</b>, <b>tonight</b>, <b>next week</b>) mavjudligi suhbatdoshga harakat aynan kelajakdagi reja haqida ekanligini aniq ko'rsatib beradi."
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "topic": "Reported speech - Questions (savol gaplarni ko'chirish)",
+      "parts": {
+        "1": "📌 <b>Reported Speech - Questions</b>: O'zlashtirma savol gaplar (1/5-qism)\n\n💡 Biror kishining bergan savolini boshqa shaxsga yetkazib berish uchun <b>Reported Speech - Questions</b> (o'zlashtirma savol gaplar) qoidasidan foydalanamiz. Kundalik muloqotda \"U mendan qayerga ketayotganimni so'radi\" kabi jumlalarni tez-tez ishlatamiz. Ingliz tilida savol gapni o'zlashtirma gapga aylantirishning o'ziga xos grammatik tartibi mavjud. Bunda eng asosiy qoida shundaki, gapdagi so me'yoriy so'roq tartibi yo'qolib, jumla <b>darak gap shakliga</b> o'tadi hamda zamonlar bir qadam orqaga suriladi.\n\n📖 <b>Misollar:</b>\n\n🔹 Direct: <i>\"Where do you live?\" he asked.</i>\nReported: He asked me <b>where I lived</b>.\n(U mendan qayerda yashashimni so'radi.)\n\n🔹 Direct: <i>\"Are you ready?\" she asked.</i>\nReported: She asked <b>if I was ready</b>.\n(U mendan tayyormanmi yo'qligini so'radi.)\n\n📝 Ushbu seriyamizning keyingi qismlarida <b>Yes/No questions</b> va <b>Wh-questions</b> turlarining o'zlashtirma gapdagi darak hamda inkor tuzilishlarini batafsil ko'rib chiqamiz. Channelimizni kuzatib boring!"
       }
     }
   ]
