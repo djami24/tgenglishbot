@@ -10,7 +10,8 @@
       "Must, Have to (majburiyat uchun)",
       "Present Continuous (hozir davom etayotgan harakatlar uchun)",
       "Present Continuous for future (rejalashtirilgan kelajak tadbirlar uchun)",
-      "Reported speech - Questions (savol gaplarni ko'chirish)"
+      "Reported speech - Questions (savol gaplarni ko'chirish)",
+      "Can, Could (qobiliyat, imkoniyat va ruxsat uchun)"
     ],
     "topic_vocab": [
       "People & Personality (Insonlar va xarakter)",
@@ -89,10 +90,10 @@
     ]
   },
   "grammar_daily": {
-    "date": "2026-12-18",
-    "topic": "Reported speech - Questions (savol gaplarni ko'chirish)",
+    "date": "2026-12-20",
+    "topic": "Can, Could (qobiliyat, imkoniyat va ruxsat uchun)",
     "part": 1,
-    "video_url": "https://www.youtube.com/watch?v=eplQBhE0-Hg",
+    "video_url": "https://www.youtube.com/watch?v=IyPH-lHuMTc",
     "cycle_complete_today": false
   },
   "grammar_archive": [
@@ -857,6 +858,13 @@
       "topic": "Reported speech - Questions (savol gaplarni ko'chirish)",
       "parts": {
         "1": "📌 <b>Reported Speech - Questions</b>: O'zlashtirma savol gaplar (1/5-qism)\n\n💡 Biror kishining bergan savolini boshqa shaxsga yetkazib berish uchun <b>Reported Speech - Questions</b> (o'zlashtirma savol gaplar) qoidasidan foydalanamiz. Kundalik muloqotda \"U mendan qayerga ketayotganimni so'radi\" kabi jumlalarni tez-tez ishlatamiz. Ingliz tilida savol gapni o'zlashtirma gapga aylantirishning o'ziga xos grammatik tartibi mavjud. Bunda eng asosiy qoida shundaki, gapdagi so me'yoriy so'roq tartibi yo'qolib, jumla <b>darak gap shakliga</b> o'tadi hamda zamonlar bir qadam orqaga suriladi.\n\n📖 <b>Misollar:</b>\n\n🔹 Direct: <i>\"Where do you live?\" he asked.</i>\nReported: He asked me <b>where I lived</b>.\n(U mendan qayerda yashashimni so'radi.)\n\n🔹 Direct: <i>\"Are you ready?\" she asked.</i>\nReported: She asked <b>if I was ready</b>.\n(U mendan tayyormanmi yo'qligini so'radi.)\n\n📝 Ushbu seriyamizning keyingi qismlarida <b>Yes/No questions</b> va <b>Wh-questions</b> turlarining o'zlashtirma gapdagi darak hamda inkor tuzilishlarini batafsil ko'rib chiqamiz. Channelimizni kuzatib boring!"
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "topic": "Can, Could (qobiliyat, imkoniyat va ruxsat uchun)",
+      "parts": {
+        "1": "📌 <b>Can</b> va <b>Could</b> modal fe'llari (1/5-qism)\n\nBugun ingliz tilida eng ko'p qo'llanadigan <b>modal fe'llar</b> — <b>can</b> va <b>could</b> haqida gaplashamiz. Bu fe'llar asosan biror ishni bajarishdagi <b>qobiliyat</b>, muayyan vaziyatdagi <b>imkoniyat</b> hamda birovdan <b>ruxsat</b> so'rash yoki ruxsat berish uchun ishlatiladi. Masalan, hozirgi zamonda biror narsani qila olishingizni ko'rsatish uchun <b>can</b>, o'tgan zamondagi qobiliyat yoki xushmuomala iltimoslar uchun esa <b>could</b> so'zidan foydalanasiz. Ushbu mavzuni puxta egallash ingliz tilida erkin muloqot qilishda juda muhim hisoblanadi.\n\n📖 <b>Misollar:</b>\n\n• <i>I <b>can speak</b> English fluently.</i> — Men ingliz tilida ravon <b>gapira olaman</b>.\n• <i><b>Could</b> you help me, please?</i> — Menga yordam bera <b>olasizmi</b>?\n\n💡 <b>Keyingi qismlarda:</b>\nUshbu seriyamizning keyingi qismlarida <b>can</b> va <b>could</b> fe'llari yordamida darak, inkor hamda so mezonlar bo'yicha so'roq gaplarni to'g'ri tuzish qoidalarini alohida va batafsil ko'rib chiqamiz. Kanalimizni kuzatib boring!"
       }
     }
   ]
