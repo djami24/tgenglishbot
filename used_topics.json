@@ -11,7 +11,8 @@
       "Present Continuous (hozir davom etayotgan harakatlar uchun)",
       "Present Continuous for future (rejalashtirilgan kelajak tadbirlar uchun)",
       "Reported speech - Questions (savol gaplarni ko'chirish)",
-      "Can, Could (qobiliyat, imkoniyat va ruxsat uchun)"
+      "Can, Could (qobiliyat, imkoniyat va ruxsat uchun)",
+      "Going to (rejalar va niyatlar uchun)"
     ],
     "topic_vocab": [
       "People & Personality (Insonlar va xarakter)",
@@ -90,10 +91,10 @@
     ]
   },
   "grammar_daily": {
-    "date": "2026-12-20",
-    "topic": "Can, Could (qobiliyat, imkoniyat va ruxsat uchun)",
-    "part": 2,
-    "video_url": "https://www.youtube.com/watch?v=IyPH-lHuMTc",
+    "date": "2026-12-22",
+    "topic": "Going to (rejalar va niyatlar uchun)",
+    "part": 1,
+    "video_url": "https://www.youtube.com/watch?v=IpmmTWcjVbM",
     "cycle_complete_today": false
   },
   "grammar_archive": [
@@ -866,6 +867,13 @@
       "parts": {
         "1": "📌 <b>Can</b> va <b>Could</b> modal fe'llari (1/5-qism)\n\nBugun ingliz tilida eng ko'p qo'llanadigan <b>modal fe'llar</b> — <b>can</b> va <b>could</b> haqida gaplashamiz. Bu fe'llar asosan biror ishni bajarishdagi <b>qobiliyat</b>, muayyan vaziyatdagi <b>imkoniyat</b> hamda birovdan <b>ruxsat</b> so'rash yoki ruxsat berish uchun ishlatiladi. Masalan, hozirgi zamonda biror narsani qila olishingizni ko'rsatish uchun <b>can</b>, o'tgan zamondagi qobiliyat yoki xushmuomala iltimoslar uchun esa <b>could</b> so'zidan foydalanasiz. Ushbu mavzuni puxta egallash ingliz tilida erkin muloqot qilishda juda muhim hisoblanadi.\n\n📖 <b>Misollar:</b>\n\n• <i>I <b>can speak</b> English fluently.</i> — Men ingliz tilida ravon <b>gapira olaman</b>.\n• <i><b>Could</b> you help me, please?</i> — Menga yordam bera <b>olasizmi</b>?\n\n💡 <b>Keyingi qismlarda:</b>\nUshbu seriyamizning keyingi qismlarida <b>can</b> va <b>could</b> fe'llari yordamida darak, inkor hamda so mezonlar bo'yicha so'roq gaplarni to'g'ri tuzish qoidalarini alohida va batafsil ko'rib chiqamiz. Kanalimizni kuzatib boring!",
         "2": "📌 <b>Can</b> va <b>Could</b>: Darak gaplar (2/5-qism)\n\n📖 <b>Darak gap tuzilish formulasi:</b>\n\n<b>Subject + can / could + Verb (V1)</b>\n\n<i>Eslatma: Modal fe'llardan keyin keladigan asosiy fe'l har doim boshlang'ich shaklda (V1) ishlatiladi.</i>\n\n💡 <b>Misollar:</b>\n\n🗣️ She <b>can speak</b> three languages fluently.\n(U uchta tilda ravon <b>gapira oladi</b>. – Hozirgi zamondagi qobiliyat)\n\n🗣️ When I was young, I <b>could run</b> very fast.\n(Yoshligimda men juda tez <b>yugura olardim</b>. – O'tgan zamondagi qobiliyat)\n\n🗣️ You <b>can use</b> my laptop for your project.\n(Loyihangiz uchun mening noutbukimdan <b>foydalanishingiz mumkin</b>. – Ruxsat)\n\n🗣️ It <b>could rain</b> later today, so take an umbrella.\n(Bugun keyinroq yomg'ir <b>yog'ishi mumkin</b>, shuning uchun soyabon oling. – Imkoniyat / Ehtimol)\n\n❗ <b>Tez-tez uchraydigan xato:</b>\n\n<b>Can</b> hamda <b>could</b> so'zlaridan so'ng <b>to</b> yuklamasini ishlatish va <b>he / she / it</b> egalaridan keyin fe'lga <b>-s</b> qo'shimchasini qo'shish katta xatodir!\n\n❌ <i>Xato:</i> He can <b>to</b> play guitar. / He can<b>s</b> play guitar.\n✅ <i>To'g'ri:</i> He <b>can play</b> guitar."
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "topic": "Going to (rejalar va niyatlar uchun)",
+      "parts": {
+        "1": "📌 <b>Going to</b> iborasi: rejalar va niyatlar (1/5-qism)\n\n💡 Kundalik muloqotda kelajakdagi <b>rejalarimiz</b> va <b>niyatlarimiz</b> haqida tez-tez gapiramiz. O'zbek tilidagi <i>\"-moqchi bo'lmoq\"</i> ma'nosini ingliz tilida <b>be going to</b> iborasi beradi. Ushbu tuzilma suhbatdan oldin rejalashtirilgan, qaror qilib bo mezonlangan aniq ish-harakatlarni ifodalash uchun ishlatiladi. Masalan, bugun kechqurun nima qilishingiz yoki yozgi ta'tildagi rejalaringiz haqida gapirganda aynan shu birikma qo'llaniladi.\n\n📖 <b>Misollar:</b>\n\n🗣️ I <b>am going to learn</b> English this year.\n(Men bu yil ingliz tilini <b>o'rganmoqchiman</b>.)\n\n🗣️ We <b>are going to buy</b> a new car.\n(Biz yangi mashina <b>sotib olmoqchimiz</b>.)\n\n📝 Seriyamizning keyingi qismlarida <b>be going to</b> iborasi yordamida darak, inkor va so'roq gaplarni to'g mezon tuzish qoidalarini batafsil ko'rib chiqamiz."
       }
     }
   ]
