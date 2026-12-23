@@ -12,7 +12,8 @@
       "Present Continuous for future (rejalashtirilgan kelajak tadbirlar uchun)",
       "Reported speech - Questions (savol gaplarni ko'chirish)",
       "Can, Could (qobiliyat, imkoniyat va ruxsat uchun)",
-      "Going to (rejalar va niyatlar uchun)"
+      "Going to (rejalar va niyatlar uchun)",
+      "Reported speech - Statements (say va tell bilan gaplarni ko'chirish)"
     ],
     "topic_vocab": [
       "People & Personality (Insonlar va xarakter)",
@@ -91,10 +92,10 @@
     ]
   },
   "grammar_daily": {
-    "date": "2026-12-22",
-    "topic": "Going to (rejalar va niyatlar uchun)",
-    "part": 3,
-    "video_url": "https://www.youtube.com/watch?v=IpmmTWcjVbM",
+    "date": "2026-12-23",
+    "topic": "Reported speech - Statements (say va tell bilan gaplarni ko'chirish)",
+    "part": 1,
+    "video_url": "https://www.youtube.com/watch?v=cW3pdeTYFZc",
     "cycle_complete_today": false
   },
   "grammar_archive": [
@@ -876,6 +877,13 @@
         "1": "📌 <b>Going to</b> iborasi: rejalar va niyatlar (1/5-qism)\n\n💡 Kundalik muloqotda kelajakdagi <b>rejalarimiz</b> va <b>niyatlarimiz</b> haqida tez-tez gapiramiz. O'zbek tilidagi <i>\"-moqchi bo'lmoq\"</i> ma'nosini ingliz tilida <b>be going to</b> iborasi beradi. Ushbu tuzilma suhbatdan oldin rejalashtirilgan, qaror qilib bo mezonlangan aniq ish-harakatlarni ifodalash uchun ishlatiladi. Masalan, bugun kechqurun nima qilishingiz yoki yozgi ta'tildagi rejalaringiz haqida gapirganda aynan shu birikma qo'llaniladi.\n\n📖 <b>Misollar:</b>\n\n🗣️ I <b>am going to learn</b> English this year.\n(Men bu yil ingliz tilini <b>o'rganmoqchiman</b>.)\n\n🗣️ We <b>are going to buy</b> a new car.\n(Biz yangi mashina <b>sotib olmoqchimiz</b>.)\n\n📝 Seriyamizning keyingi qismlarida <b>be going to</b> iborasi yordamida darak, inkor va so'roq gaplarni to'g mezon tuzish qoidalarini batafsil ko'rib chiqamiz.",
         "2": "📌 <b>Grammar Time:</b> <b>Going to</b> — Darak gaplar (2/5-qism)\n\n💡 Oldindan rejalashtirilgan ish-harakat va niyatlarni ifodalashda <b>going to</b> iborasining darak gap shaklidan foydalanamiz.\n\n📖 <b>Darak gap formulasi:</b>\n<b>Subject + am / is / are + going to + Verb (V1)</b>\n\nEslab qoling:\n• <b>I am going to...</b>\n• <b>He / She / It is going to...</b>\n• <b>We / You / They are going to...</b>\n\n✅ <b>Misollar:</b>\n\n• I <b>am going to learn</b> English this year.\n(Men bu yil ingliz tilini o'rganmoqchiman.)\n\n• She <b>is going to buy</b> a new phone tomorrow.\n(U ertaga yangi telefon sotib olmoqchi.)\n\n• We <b>are going to visit</b> Samarkand next month.\n(Biz kelasi oy Samarqandga bormoqchimiz.)\n\n• They <b>are going to watch</b> a movie tonight.\n(Ular bugun kechqurun kino tomosha qilishmoqchi.)\n\n❗ <b>Keng tarqalgan xato:</b>\nO'rganuvchilar ko'pincha <b>be</b> fe'lini (am/is/are) tushirib qoldirishadi. Masalan, <i>\"I going to play\"</i> deyish grammatik jihatdan xato bo'lib, <b>\"I am going to play\"</b> shaklida yozish to'g'ri bo'ladi.",
         "3": "📌 <b>Going to</b> iborasi: Inkor gaplar (3/5-qism)\n\n💡 <b>Going to</b> iborasi yordamida inkor gap tuzish uchun <b>to be</b> (am/is/are) fe'lidan so'ng <b>not</b> inkor yuklamasi qo'yiladi.\n\n📖 Inkor gap formulasi:\n<b>Subject + am/is/are + not + going to + V1</b>\n\n🔤 Qisqartma shakllari:\n• <b>is not going to</b> = <b>isn't going to</b>\n• <b>are not going to</b> = <b>aren't going to</b>\n• <b>am not going to</b> = <b>I'm not going to</b>\n\n🗣️ Misollar:\n\n1. <b>I'm not going to buy</b> a new car this year.\n<i>(Men bu yil yangi mashina sotib olmoqchi emasman.)</i>\n\n2. <b>He isn't going to attend</b> the meeting tomorrow.\n<i>(U ertaga majlisda qatnashmoqchi emas.)</i>\n\n3. <b>We aren't going to travel</b> abroad this summer.\n<i>(Biz bu yozda chet elga sayohat qilmoqchi emasmiz.)</i>\n\n4. <b>She isn't going to watch</b> that movie tonight.\n<i>(U bugun kechqurun u kinoni tomosha qilmoqchi emas.)</i>\n\n❗ <b>Muhim eslatma:</b>\nInkor gaplarda <b>going to</b> iborasidan keyin keladigan asosiy fe'l har doim boshlang'ich shaklda (V1) bo'lishi kerak. Unga qayta <b>-ing</b> qo'shimchasini qo'shmang!\n\n✅ <b>To'g'ri:</b> He <b>isn't going to play</b> football.\n❌ <b>Noto'g'ri:</b> He isn't going to playing football."
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "topic": "Reported speech - Statements (say va tell bilan gaplarni ko'chirish)",
+      "parts": {
+        "1": "📌 <b>Reported Speech</b>: O'zlashtirma gap haqida umumiy tushuncha (1/5-qism)\n\n📖 <b>Reported speech</b> (O'zlashtirma gap) – bu biror inson aytgan fikrni boshqalarga yetkazish uchun ishlatiladigan grammatik vositadir. Kundalik muloqotda \"U menga shunday dedi\" yoki \"Do'stim kelishini aytdi\" kabi gaplarni tuzishda aynan shu qoidaga tayanamiz. Ingliz tilida ko'chirilayotgan gaplar asosan <b>say</b> va <b>tell</b> fe'llari yordamida bog'lanadi. Ushbu ma'lumotni to'g'ri yetkazish uchun gapdagi zamonlar va olmoshlar ham mos ravishda o'zgaradi.\n\n🗣️ <b>Oddiy misollar:</b>\n\n🔹 Direct: \"I like English,\" he said.\n👉 Reported: He said that he <b>liked English</b>. (U ingliz tilini yoqtirishini aytdi.)\n\n🔹 Direct: \"I am busy,\" Mary told me.\n👉 Reported: Mary <b>told me</b> that she was busy. (Meri menga bandligini aytdi.)\n\n💡 <b>Eslatma:</b> Bugun biz o'zlashtirma gapning mohiyatini tushunib oldik. Seriyamizning keyingi qismlarida darak, inkor hamda so'roq gap tuzilishlarini va <b>say</b> hamda <b>tell</b> fe'llarining ishlatilish farqlarini batafsil ko'rib chiqamiz."
       }
     }
   ]
