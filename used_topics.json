@@ -17,7 +17,8 @@
       "Second Conditional (hozir yoki kelajakdagi xayoliy vaziyatlar uchun)",
       "Adverbs and adverbial phrases (tarz, chastota, vaqt, joy ifodalari)",
       "Past Perfect (o'tmish voqealar tartibini ko'rsatish uchun)",
-      "Present Simple (oddiy hozirgi zamon - odatlar va faktlar uchun)"
+      "Present Simple (oddiy hozirgi zamon - odatlar va faktlar uchun)",
+      "Comparatives and Superlatives - muntazam va notartib shakllar"
     ],
     "topic_vocab": [
       "People & Personality (Insonlar va xarakter)",
@@ -108,10 +109,10 @@
     ]
   },
   "grammar_daily": {
-    "date": "2026-12-27",
-    "topic": "Present Simple (oddiy hozirgi zamon - odatlar va faktlar uchun)",
-    "part": 3,
-    "video_url": "https://www.youtube.com/watch?v=nvVdIJ0las0",
+    "date": "2026-12-29",
+    "topic": "Comparatives and Superlatives - muntazam va notartib shakllar",
+    "part": 1,
+    "video_url": null,
     "cycle_complete_today": false
   },
   "grammar_archive": [
@@ -941,6 +942,13 @@
         "1": "🇬🇧 <b>Present Simple</b>: Odatlar va faktlar zamoni (1/5-qism)\n\n📌 <b>Present Simple</b> (oddiy hozirgi zamon) ingliz tilida eng ko'p qo'llaniladigan asosiy zamonlardan biridir. Biz bu zamondan har kuni takrorlanadigan <b>odatlar</b>, kunlik <b>tartib</b> va doimiy <b>faktlarni</b> ifodalashda foydalanamiz. Masalan, har kuni ertalab kofe ichishingiz yoki quyosh sharqdan chiqishi kabi umumiy haqiqatlar aynan shu zamonda aytiladi. Ushbu zamon ayni daqiqada sodir bo'layotgan harakatni emas, balki umumiy va doimiy ro'y beradigan holatlarni ko'rsatadi.\n\n💡 <b>Misollar:</b>\n\n• I <b>drink</b> coffee every morning.\n(Men har kuni ertalab kofe <b>ichaman</b>.)\n\n• The Sun <b>rises</b> in the east.\n(Quyosh sharqdan <b>chiqadi</b>.)\n\n📝 <b>Keyingi qismlarda:</b>\nUshbu seriyamizning keyingi qismlarida <b>Present Simple</b> zamonida darak, inkor va so'roq gap tuzilishini hamda ularning qoidalarini birma-bir batafsil ko'rib chiqamiz. Kanalimizni kuzatib boring!",
         "2": "📌 Present Simple: <b>Darak gaplar</b> shakli (2/5-qism)\n\nPresent Simple zamonida darak gap tuzish juda oddiy. Barchasi egaga (so'zlovchiga) bog'liq!\n\n📖 <b>Darak gap formulasi:</b>\n\n• <b>I / You / We / They</b> + <b>Verb</b>\n• <b>He / She / It</b> + <b>Verb + -s / -es</b>\n\n🗣️ <b>Misollar:</b>\n\n• I <b>work</b> at a school.\n(Men maktabda <i>ishlayman</i>.)\n\n• She <b>speaks</b> English fluently.\n(U ingliz tilida ravon <i>gapiradi</i>.)\n\n• We <b>drink</b> coffee in the morning.\n(Biz ertalab kofe <i>ichamiz</i>.)\n\n• My brother <b>plays</b> tennis on Saturdays.\n(Akam shanba kunlari tennis <i>o'ynaydi</i>.)\n\n❗ <b>Tez-tez uchraydigan xato:</b>\n\nUchinchi shaxs birlikda (<b>he</b>, <b>she</b>, <b>it</b>) fe'l oxiriga <b>-s</b> yoki <b>-es</b> qo'shimchasini qo'shishni unutmang. Masalan, \"<i>He speak English</i>\" deb yozish xato, to'g'risi — <b>\"He speaks English\"</b> bo'ladi.",
         "3": "📌 <b>Present Simple</b>: Inkor gaplar (3/5-qism)\n\n💡 Oddiy hozirgi zamonda inkor gap tuzish uchun <b>don't</b> (do not) hamda <b>doesn't</b> (does not) yordamchi fe'llaridan foydalanamiz.\n\n📖 <b>Inkor gap formulasi:</b>\n<b>Subject</b> + <b>don't / doesn't</b> + <b>V1</b> (asosiy fe'l)\n\n• <b>I / You / We / They</b> + <b>don't</b> + fe'l\n• <b>He / She / It</b> + <b>doesn't</b> + fe'l\n\n🗣️ <b>Misollar:</b>\n\n• I <b>don't drink</b> coffee in the evening.\n(Men kechqurun kofe <i>ichmayman</i>.)\n\n• She <b>doesn't work</b> on Sundays.\n(U yakshanba kunlari <i>ishlamaydi</i>.)\n\n• We <b>don't watch</b> TV every day.\n(Biz har kuni televizor <i>ko'rmaymiz</i>.)\n\n• He <b>doesn't like</b> spicy food.\n(U achchiq ovqatni <i>yoqtirmaydi</i>.)\n\n❗ <b>Muhim eslatma:</b>\nGapda <b>doesn't</b> ishlatilganda, asosiy fe'ldagi <b>-s</b> yoki <b>-es</b> qo'shimchasi tushib qoladi. \n❌ He <b>doesn't likes</b> milk. (Xato)\n✅ He <b>doesn't like</b> milk. (To'g'ri)"
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "topic": "Comparatives and Superlatives - muntazam va notartib shakllar",
+      "parts": {
+        "1": "📌 <b>Comparatives and Superlatives</b>: Sifat darajalari (1/5-qism)\n\n📖 Bugungi darsimizda ingliz tilidagi eng muhim mavzulardan biri — sifatlarning <b>qiyosiy</b> (Comparative) va <b>orttirma</b> (Superlative) darajalarini o'rganishni boshlaymiz. Ushbu grammatik qoida ikki yoki undan ortiq narsa, shaxs hamda tushunchalarni bir-biri bilan taqqoslash uchun ishlatiladi. Kundalik muloqotda biron narsaning kattaroq, tezroq yoki <b>eng yaxshi</b> ekanligini ko'rsatishda bu qoida juda qo'l keladi. Sifatlar darajalanish jarayonida <b>muntazam</b> (regular) va <b>notartib</b> (irregular) shakllarga bo'linadi.\n\n💡 <b>Misollar:</b>\n\n• Tashkent is <b>bigger</b> than Samarkand.\n(Toshkent Samarqanddan <i>kattaroq</i>.)\n\n• This is the <b>most interesting</b> book.\n(Bu <i>eng qiziqarli</i> kitob.)\n\n📝 <b>Keyingi qismlarda:</b> Seriyamizning davomida ushbu darajalarning hosil bo'lish qoidalari hamda darak, inkor va so'roq gaplarda to'g'ri qo'llanishini birma-bir ko'rib chiqamiz."
       }
     }
   ]
