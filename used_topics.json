@@ -18,7 +18,8 @@
       "Adverbs and adverbial phrases (tarz, chastota, vaqt, joy ifodalari)",
       "Past Perfect (o'tmish voqealar tartibini ko'rsatish uchun)",
       "Present Simple (oddiy hozirgi zamon - odatlar va faktlar uchun)",
-      "Comparatives and Superlatives - muntazam va notartib shakllar"
+      "Comparatives and Superlatives - muntazam va notartib shakllar",
+      "Relative clauses - Defining va Non-defining (who, which, that bilan)"
     ],
     "topic_vocab": [
       "People & Personality (Insonlar va xarakter)",
@@ -110,10 +111,10 @@
     ]
   },
   "grammar_daily": {
-    "date": "2026-12-29",
-    "topic": "Comparatives and Superlatives - muntazam va notartib shakllar",
-    "part": 2,
-    "video_url": null,
+    "date": "2026-12-30",
+    "topic": "Relative clauses - Defining va Non-defining (who, which, that bilan)",
+    "part": 1,
+    "video_url": "https://www.youtube.com/watch?v=eFmfoeTkhH0",
     "cycle_complete_today": false
   },
   "grammar_archive": [
@@ -951,6 +952,13 @@
       "parts": {
         "1": "📌 <b>Comparatives and Superlatives</b>: Sifat darajalari (1/5-qism)\n\n📖 Bugungi darsimizda ingliz tilidagi eng muhim mavzulardan biri — sifatlarning <b>qiyosiy</b> (Comparative) va <b>orttirma</b> (Superlative) darajalarini o'rganishni boshlaymiz. Ushbu grammatik qoida ikki yoki undan ortiq narsa, shaxs hamda tushunchalarni bir-biri bilan taqqoslash uchun ishlatiladi. Kundalik muloqotda biron narsaning kattaroq, tezroq yoki <b>eng yaxshi</b> ekanligini ko'rsatishda bu qoida juda qo'l keladi. Sifatlar darajalanish jarayonida <b>muntazam</b> (regular) va <b>notartib</b> (irregular) shakllarga bo'linadi.\n\n💡 <b>Misollar:</b>\n\n• Tashkent is <b>bigger</b> than Samarkand.\n(Toshkent Samarqanddan <i>kattaroq</i>.)\n\n• This is the <b>most interesting</b> book.\n(Bu <i>eng qiziqarli</i> kitob.)\n\n📝 <b>Keyingi qismlarda:</b> Seriyamizning davomida ushbu darajalarning hosil bo'lish qoidalari hamda darak, inkor va so'roq gaplarda to'g'ri qo'llanishini birma-bir ko'rib chiqamiz.",
         "2": "📌 <b>Comparatives & Superlatives: Darak gap tuzilishi (2/5)</b>\n\nBugungi darsimizda sifatlarning qiyosiy va orttirma darajalarida <b>darak gap</b> (affirmative) tuzish formulalari va ularning ishlatilishini ko'rib chiqamiz.\n\n📖 <b>Gap tuzish formulalari:</b>\n\n1. <b>Qiyosiy daraja (Comparative):</b>\n<b>Ega</b> + <b>fe'l</b> + <b>sifat + -er</b> (yoki <b>more + sifat</b>) + <b>than</b> + <b>to'ldiruvchi</b>\n\n2. <b>Orttirma daraja (Superlative):</b>\n<b>Ega</b> + <b>fe'l</b> + <b>the</b> + <b>sifat + -est</b> (yoki <b>most + sifat</b>)\n\n🗣️ <b>Misollar:</b>\n\n• <b>Anvar is taller than</b> his brother.\n(Anvar akasiga qaraganda <i>uzunroq</i>.)\n\n• <b>This car is more expensive than</b> that one.\n(Bu mashina anavinisidan <i>qimmatroq</i>.)\n\n• <b>Health is the most important thing</b> in life.\n(Salomatlik hayotdagi <i>eng muhim</i> narsadir.)\n\n• <b>Today is the best day</b> of my life.\n(Bugun hayotimdagi <i>eng yaxshi</i> kun.)\n\n❗ <b>Tez-tez uchraydigan xato:</b>\n\nBir sifatda bir vaqtning o'zida ikkita qiyosiy shaklni ishlatmang. Masalan, <b>more cheaper</b> deyish grammatik xato hisoblanadi, to'g'ri shakli — <b>cheaper</b>. Shuningdek, orttirma darajada <b>the</b> artiklini ishlatishni unutmang."
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "topic": "Relative clauses - Defining va Non-defining (who, which, that bilan)",
+      "parts": {
+        "1": "📌 <b>Relative Clauses</b>: Umumiy tushuncha (1/5-qism)\n\n🎓 Ingliz tilida <b>Relative clauses</b> (nisbiy ergash gaplar) shaxs, narsa yoki joy haqida qo'shimcha ma'lumot berish uchun xizmat qiladi. Ular ikkita alohida gapni bir-biriga bog'lab, nutqimizni yanada ravon va tabiiy qilishga yordam beradi. Ushbu gaplarni tuzishda asosan <b>who</b> (insonlar uchun), <b>which</b> (narsalar va hayvonlar uchun) hamda <b>that</b> olmoshlaridan foydalaniladi. Mazkur mavzu <b>Defining</b> (muhim ma'lumot beruvchi) va <b>Non-defining</b> (qo'shimcha ma'lumot beruvchi) kabi ikkita asosiy turga bo'linadi.\n\n📖 <b>Misollar:</b>\n\n• The man <b>who</b> called you is my brother.\n<i>(Sizga qo'ng'iroq qilgan kishi — mening akam.)</i>\n\n• The car <b>which</b> is parked outside belongs to Jane.\n<i>(Tashqarida to'xtab turgan mashina Jeynga tegishli.)</i>\n\n💡 Ushbu seriyaning keyingi qismlarida har bir turning farqlari hamda ularning darak, inkor va so'roq gaplardagi tuzilishi va qoidalarini batafsil ko'rib chiqamiz. Kanaldan uzoqlashmang!"
       }
     }
   ]
